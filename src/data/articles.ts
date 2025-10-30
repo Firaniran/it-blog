@@ -3,7 +3,7 @@ export const articles = [
     id: 1,
     title: "Karier di Bidang Keamanan Siber untuk Lulusan IT",
     summary:
-      "Dengan meningkatnya ancaman siber, cybersecurity menjadi bidang denga peluang kerja yang terus berkembang.",
+      "Dengan meningkatnya ancaman siber, cybersecurity menjadi bidang dengan peluang kerja yang terus berkembang.",
     author: "Andryan A",
     date: "October 21, 2025",
     category: "Cybersecurity",
@@ -64,6 +64,7 @@ export const articles = [
       <p style="color: #374151; margin-bottom: 1rem; line-height: 1.75;">
         Seorang front-end developer bertugas menerjemahkan desain UI/UX menjadi kode nyata menggunakan bahasa seperti HTML, CSS, dan JavaScript. Mereka juga memanfaatkan framework modern seperti React, Vue, atau Angular untuk membangun aplikasi web interaktif dan responsif.
       </p>
+
       <h2 style="font-size: 1.5rem; font-weight: 600; color: #1f2937; margin-top: 2rem; margin-bottom: 1rem;">Skill yang Dibutuhkan</h2>
       <ul style="margin: 1rem 0; padding-left: 1.5rem; list-style: disc;">
         <li style="color: #374151; margin-bottom: 0.5rem;">Kemampuan menggunakan HTML, CSS, dan JavaScript secara mendalam.</li>
